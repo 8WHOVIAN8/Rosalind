@@ -8,8 +8,8 @@ Note : For each problem I write my own solution first, then note what I learned 
 
 | # | ID | Problem | Biology I learned | Notes on the approach |
 |---|----|---------|-------------------|-----------------------|
-| 1 | [DNA](stronghold/DNA.py) | Counting DNA Nucleotides | - | def qt(s) 이렇게 함수를 정의 후, s.count("A") 사용 가능 |
-| 2 | [RNA](stronghold/RNA.py) | Transcribing DNA into RNA | Transcription copies DNA into RNA, replacing T with U | |
+| 1 | [DNA](DNA.py) | Counting DNA Nucleotides | - | def qt(s) 이렇게 함수를 정의 후, s.count("A") 사용 가능 |
+| 2 | [RNA](RNA.py) | Transcribing DNA into RNA | Transcription copies DNA into RNA, replacing T with U | |
 | 3 | | | | |
 
 ## Layout 
