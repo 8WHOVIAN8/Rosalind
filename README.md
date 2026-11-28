@@ -1,6 +1,6 @@
 # Rosalind
 
-Working through [Rosalind[(https://rosalind.info) problems to learn bioinformatics algorithms.
+Working through [Rosalind](https://rosalind.info) problems to learn bioinformatics algorithms.
 
 Note : For each problem I write my own solution first, then note what I learned (any cleaner approach, biology etc). 
 
@@ -10,7 +10,7 @@ Note : For each problem I write my own solution first, then note what I learned 
 |---|----|---------|-------------------|-----------------------|
 | 1 | [DNA](DNA.py) | Counting DNA Nucleotides | - | def qt(s) 이렇게 함수를 정의 후, s.count("A") 사용 가능 |
 | 2 | [RNA](RNA.py) | Transcribing DNA into RNA | | replace로 대체 |
-| 3 | | | | |
+
 
 ## Layout 
 
