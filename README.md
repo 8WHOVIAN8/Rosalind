@@ -12,6 +12,7 @@ Note : For each problem I write my own solution first, then note what I learned 
 | 2 | [RNA](RNA.py) | Transcribing DNA into RNA | | replace로 대체 |
 | 3 | [REVC](REVC.py) | Complementing a Strand of DNA | | strip()으로 마지막 띄어쓰기 삭제 필요, pair는 list와 다르게 짝지어진 pair가 출력 됨, 뒤에 한개씩 연결돼서 출력되게 += pair[ch] 사용 |
 | 4 | [FIB](FIB.py) | Rabbits and Recurrence Relations | | 문자열<->숫자, .append로 끝에 값 추가 |
+| 5 | [GC](GC.py) | Computing GC Content | | .startswith() |
 
 
 ## Layout 
