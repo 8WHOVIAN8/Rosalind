@@ -14,6 +14,7 @@ Note : For each problem I write my own solution first, then note what I learned 
 | 4 | [FIB](FIB.py) | Rabbits and Recurrence Relations | | 문자열<->숫자, .append로 끝에 값 추가 |
 | 5 | [GC](GC.py) | Computing GC Content | | .startswith() |
 | 6 | [HAMM](HAMM.py) | Counting Point Mutations | | split()은 줄바꿈도 같이 삭제 |
+| 7 | [IPRB](IPRB.py) | Mendel's First Law | | map()은 모든 값에 같은 함수를 각각 적용 |
 
 
 ## Layout 
