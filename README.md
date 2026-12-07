@@ -16,6 +16,7 @@ Note : For each problem I write my own solution first, then note what I learned 
 | 6 | [HAMM](HAMM.py) | Counting Point Mutations | | split()은 줄바꿈도 같이 삭제 |
 | 7 | [IPRB](IPRB.py) | Mendel's First Law | | map()은 모든 값에 같은 함수를 각각 적용 |
 | 8 | [PROT](PROT.py) | Translating RNA into Protein | | range(시작, 끝, 간격), 끝 값은 포함되지 않는다 |
+| 9 | [SUBS](SUBS.py) | Finding a Motif in DNA | Motif : Interval of nucleotides or of amino acids that has biological importance | *result : 리스트를 풀어서 값을 하나씩 따로 넘긴다 |
 
 
 ## Layout 
